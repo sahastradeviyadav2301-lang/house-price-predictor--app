@@ -1,0 +1,166 @@
+location,bhk,sqyds,price
+Gachibowli,1,20,4500000
+Gachibowli,2,35,7800000
+Gachibowli,3,50,12000000
+Gachibowli,4,70,18000000
+Gachibowli,2,30,6500000
+Gachibowli,3,45,10500000
+Gachibowli,1,18,4000000
+Gachibowli,4,80,22000000
+Gachibowli,2,40,8500000
+Gachibowli,3,55,13500000
+Gachibowli,5,90,28000000
+Gachibowli,2,32,7000000
+Gachibowli,3,48,11200000
+Gachibowli,1,22,5000000
+Gachibowli,4,75,20000000
+Kondapur,1,18,3800000
+Kondapur,2,32,6500000
+Kondapur,3,48,9800000
+Kondapur,4,65,15000000
+Kondapur,2,28,5800000
+Kondapur,3,42,8500000
+Kondapur,1,16,3200000
+Kondapur,4,72,17000000
+Kondapur,2,36,7200000
+Kondapur,3,52,11000000
+Kondapur,5,85,22000000
+Kondapur,2,30,6000000
+Kondapur,3,46,9200000
+Kondapur,1,20,4200000
+Kondapur,4,68,16000000
+Madhapur,1,22,5200000
+Madhapur,2,38,9000000
+Madhapur,3,55,14000000
+Madhapur,4,75,21000000
+Madhapur,2,32,7500000
+Madhapur,3,48,11500000
+Madhapur,1,20,4800000
+Madhapur,4,80,24000000
+Madhapur,2,42,9800000
+Madhapur,3,60,15500000
+Madhapur,5,95,32000000
+Madhapur,2,35,8200000
+Madhapur,3,52,13000000
+Madhapur,1,25,5800000
+Madhapur,4,85,26000000
+Kukatpally,1,16,2800000
+Kukatpally,2,28,5200000
+Kukatpally,3,42,7800000
+Kukatpally,4,58,12000000
+Kukatpally,2,24,4500000
+Kukatpally,3,38,7000000
+Kukatpally,1,14,2400000
+Kukatpally,4,65,14000000
+Kukatpally,2,32,5800000
+Kukatpally,3,46,8500000
+Kukatpally,5,75,18000000
+Kukatpally,2,26,4800000
+Kukatpally,3,40,7400000
+Kukatpally,1,18,3200000
+Kukatpally,4,60,13000000
+Hitech City,1,20,5000000
+Hitech City,2,36,9500000
+Hitech City,3,52,15000000
+Hitech City,4,72,23000000
+Hitech City,2,30,8000000
+Hitech City,3,46,12500000
+Hitech City,1,18,4500000
+Hitech City,4,78,26000000
+Hitech City,2,40,10500000
+Hitech City,3,58,17000000
+Hitech City,5,92,35000000
+Hitech City,2,34,9000000
+Hitech City,3,50,14000000
+Hitech City,1,22,5500000
+Hitech City,4,82,28000000
+Banjara Hills,1,22,6000000
+Banjara Hills,2,40,12000000
+Banjara Hills,3,58,19000000
+Banjara Hills,4,80,30000000
+Banjara Hills,2,35,10000000
+Banjara Hills,3,52,16000000
+Banjara Hills,1,20,5500000
+Banjara Hills,4,85,33000000
+Banjara Hills,2,45,13000000
+Banjara Hills,3,62,21000000
+Banjara Hills,5,100,42000000
+Banjara Hills,2,38,11000000
+Banjara Hills,3,55,18000000
+Banjara Hills,1,25,7000000
+Banjara Hills,4,90,36000000
+Jubilee Hills,1,24,7000000
+Jubilee Hills,2,42,14000000
+Jubilee Hills,3,60,22000000
+Jubilee Hills,4,85,35000000
+Jubilee Hills,2,38,12000000
+Jubilee Hills,3,56,18500000
+Jubilee Hills,1,22,6500000
+Jubilee Hills,4,90,38000000
+Jubilee Hills,2,46,15000000
+Jubilee Hills,3,65,24000000
+Jubilee Hills,5,105,48000000
+Jubilee Hills,2,40,13000000
+Jubilee Hills,3,58,20000000
+Jubilee Hills,1,26,8000000
+Jubilee Hills,4,92,40000000
+Miyapur,1,15,2500000
+Miyapur,2,26,4500000
+Miyapur,3,38,6800000
+Miyapur,4,55,10500000
+Miyapur,2,22,3900000
+Miyapur,3,34,6000000
+Miyapur,1,13,2200000
+Miyapur,4,60,12000000
+Miyapur,2,28,4900000
+Miyapur,3,42,7500000
+Miyapur,5,70,15500000
+Miyapur,2,24,4200000
+Miyapur,3,36,6400000
+Miyapur,1,17,2800000
+Miyapur,4,58,11000000
+Ameerpet,1,16,3200000
+Ameerpet,2,28,5800000
+Ameerpet,3,42,9000000
+Ameerpet,4,58,13500000
+Ameerpet,2,24,5000000
+Ameerpet,3,36,7800000
+Ameerpet,1,14,2800000
+Ameerpet,4,62,15000000
+Ameerpet,2,30,6200000
+Ameerpet,3,44,9500000
+Ameerpet,5,72,20000000
+Ameerpet,2,26,5400000
+Ameerpet,3,40,8500000
+Ameerpet,1,18,3600000
+Ameerpet,4,60,14000000
+Secunderabad,1,16,3000000
+Secunderabad,2,28,5500000
+Secunderabad,3,42,8500000
+Secunderabad,4,58,13000000
+Secunderabad,2,24,4800000
+Secunderabad,3,36,7500000
+Secunderabad,1,14,2600000
+Secunderabad,4,62,14500000
+Secunderabad,2,30,5900000
+Secunderabad,3,44,9000000
+Secunderabad,5,72,19000000
+Secunderabad,2,26,5200000
+Secunderabad,3,40,8000000
+Secunderabad,1,18,3400000
+Secunderabad,4,60,13500000
+Begumpet,1,18,3800000
+Begumpet,2,32,7000000
+Begumpet,3,46,10800000
+Begumpet,4,64,16500000
+Begumpet,2,26,5900000
+Begumpet,3,38,9200000
+Begumpet,1,16,3400000
+Begumpet,4,68,18000000
+Begumpet,2,34,7400000
+Begumpet,3,48,11500000
+Begumpet,5,80,24000000
+Begumpet,2,28,6200000
+Begumpet,3,42,10000000
+Begumpet,1,20,4200000
+Begumpet,4,66,17000000
